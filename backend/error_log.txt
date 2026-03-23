@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\deepa\OneDrive\Desktop\Equilearn\backend\trace_error.py", line 11, in <module>
+    import app.services.chatbot_service
+  File "C:\Users\deepa\OneDrive\Desktop\Equilearn\backend\app\__init__.py", line 2, in <module>
+    from flask import Flask
+ModuleNotFoundError: No module named 'flask'

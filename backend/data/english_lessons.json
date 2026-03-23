@@ -1,0 +1,32 @@
+[
+    {
+        "topic": "Photosynthesis",
+        "level_easy": "Plants make their own food using sunlight, water, and carbon dioxide.",
+        "level_standard": "Photosynthesis is the process by which plants use sunlight to produce food from water and carbon dioxide.",
+        "level_expert": "Photosynthesis is a biochemical process where chlorophyll-containing organisms convert light energy into chemical energy."
+    },
+    {
+        "topic": "Gravity",
+        "level_easy": "Gravity is the force that pulls things toward Earth.",
+        "level_standard": "Gravity is a natural force that attracts objects toward each other.",
+        "level_expert": "Gravity is a fundamental interaction that causes mutual attraction between masses."
+    },
+    {
+        "topic": "Cell Division",
+        "level_easy": "Cell division is how cells make new cells.",
+        "level_standard": "Cell division is the biological process through which a cell divides into two new cells.",
+        "level_expert": "Cell division is a regulated biological mechanism involving mitosis or meiosis."
+    },
+    {
+        "topic": "Ecosystem",
+        "level_easy": "An ecosystem is a place where plants and animals live together.",
+        "level_standard": "An ecosystem is a community of living organisms interacting with their environment.",
+        "level_expert": "An ecosystem is a dynamic network of biotic and abiotic components functioning as an ecological unit."
+    },
+    {
+        "topic": "Newton's Laws",
+        "level_easy": "Objects move when a force pushes or pulls them.",
+        "level_standard": "Newton's laws describe how forces affect motion.",
+        "level_expert": "Newton's laws of motion define the relationship between force, mass, and acceleration."
+    }
+]

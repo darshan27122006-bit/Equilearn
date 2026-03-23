@@ -1,0 +1,202 @@
+[
+    {
+        "topic": "Photosynthesis",
+        "translations": {
+            "english": {
+                "level_easy": "Plants make their own food. They use sunlight, water, and air to stay healthy and grow.",
+                "level_standard": "Photosynthesis is the process where plants transform light energy into chemical energy. They use sunlight, water, and carbon dioxide to create oxygen and energy-rich sugars.",
+                "level_expert": "Photosynthesis is a multi-stage biochemical pathway occurring in chloroplasts. It involves light-dependent reactions and the Calvin cycle, where chlorophyll absorbs photons to drive the synthesis of glucose from inorganic precursors."
+            },
+            "hindi": {
+                "level_easy": "पौधे सूरज की रोशनी से अपना भोजन बनाते हैं।",
+                "level_standard": "प्रकाश संश्लेषण वह प्रक्रिया है जिसमें पौधे सूर्य के प्रकाश से भोजन बनाते हैं।",
+                "level_expert": "प्रकाश संश्लेषण एक जैव रासायनिक प्रक्रिया है जिसमें क्लोरोफिल युक्त जीव प्रकाश ऊर्जा को रासायनिक ऊर्जा में बदलते हैं।"
+            },
+            "tamil": {
+                "level_easy": "தாவரங்கள் சூரிய ஒளியை பயன்படுத்தி தங்கள் உணவை உருவாக்குகின்றன.",
+                "level_standard": "ஒளிச்சேர்க்கை என்பது தாவரங்கள் சூரிய ஒளியை பயன்படுத்தி உணவை தயாரிக்கும் செயல்முறை.",
+                "level_expert": "ஒளிச்சேர்க்கை என்பது குளோரோபிள் கொண்ட உயிரினங்கள் ஒளி ஆற்றலை இரசாயன ஆற்றலாக மாற்றும் உயிரியல் செயல்முறை."
+            },
+            "telugu": {
+                "level_easy": "మొక్కలు సూర్యకాంతిని ఉపయోగించి తమ ఆహారాన్ని తయారు చేస్తాయి.",
+                "level_standard": "ఫోటోసింథసిస్ అనేది మొక్కలు సూర్యకాంతిని ఉపయోగించి ఆహారం తయారు చేసే ప్రక్రియ.",
+                "level_expert": "ఫోటోసింథసిస్ అనేది క్లోరోఫిల్ కలిగిన జీవులు కాంతి శక్తిని రసాయన శక్తిగా మార్చే జీవరసాయన ప్రక్రియ."
+            },
+            "malayalam": {
+                "level_easy": "സസ്യങ്ങൾ സൂര്യപ്രകാശം ഉപയോഗിച്ച് ഭക്ഷണം ഉണ്ടാക്കുന്നു.",
+                "level_standard": "പ്രകാശസംശ്ലേഷണം സസ്യങ്ങൾ സൂര്യപ്രകാശം ഉപയോഗിച്ച് ഭക്ഷണം നിർമ്മിക്കുന്ന പ്രക്രിയയാണ്.",
+                "level_expert": "പ്രകാശസംശ്ലേഷണം ക്ലോറോഫിൽ ഉള്ള ജീവികൾ പ്രകാശ ഊർജ്ജം രാസ ഊർജ്ജമായി മാറ്റുന്ന ജൈവരാസ പ്രക്രിയയാണ്."
+            },
+            "kannada": {
+                "level_easy": "ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ತಮ್ಮ ಆಹಾರವನ್ನು ತಯಾರಿಸುತ್ತವೆ.",
+                "level_standard": "ಪ್ರಕಾಶ ಸಂಶ್ಲೇಷಣೆ ಎನ್ನುವುದು ಸಸ್ಯಗಳು ಸೂರ್ಯನ ಬೆಳಕನ್ನು ಬಳಸಿ ಆಹಾರ ತಯಾರಿಸುವ ಪ್ರಕ್ರಿಯೆ.",
+                "level_expert": "ಪ್ರಕಾಶ ಸಂಶ್ಲೇಷಣೆ ಕ್ಲೋರೋಫಿಲ್ ಹೊಂದಿರುವ ಜೀವಿಗಳು ಬೆಳಕಿನ ಶಕ್ತಿಯನ್ನು ರಾಸಾಯನಿಕ ಶಕ್ತಿಯಾಗಿ ಪರಿವರ್ತಿಸುವ ಜೈವ ರಾಸಾಯನಿಕ ಪ್ರಕ್ರಿಯೆ."
+            },
+            "bengali": {
+                "level_easy": "গাছ সূর্যের আলো ব্যবহার করে নিজের খাবার তৈরি করে।",
+                "level_standard": "ফটোসিন্থেসিস হল প্রক্রিয়া যার মাধ্যমে গাছ সূর্যের আলো ব্যবহার করে খাদ্য তৈরি করে।",
+                "level_expert": "ফটোসিন্থেসিস একটি জৈবরাসায়নিক প্রক্রিয়া যেখানে ক্লোরোফিলযুক্ত জীব আলো শক্তিকে রাসায়নিক শক্তিতে রূপান্তর করে।"
+            }
+        }
+    },
+    {
+        "topic": "Gravity",
+        "translations": {
+            "english": {
+                "level_easy": "Gravity is a hidden force. It pulls everything down toward the ground.",
+                "level_standard": "Gravity is the natural force that attracts objects with mass toward each other. It keeps planets in orbit and objects on Earth's surface.",
+                "level_expert": "Gravity is a fundamental interaction described by general relativity as the curvature of spacetime. In Newtonian mechanics, it is a force proportional to the product of two masses and inversely proportional to the square of the distance between them."
+            },
+            "hindi": {
+                "level_easy": "गुरुत्वाकर्षण वह बल है जो चीजों को धरती की ओर खींचता है।",
+                "level_standard": "गुरुत्वाकर्षण एक प्राकृतिक बल है जो वस्तुओं को एक-दूसरे की ओर आकर्षित करता है।",
+                "level_expert": "गुरुत्वाकर्षण एक मूलभूत बातचीत है जो द्रव्यमान के बीच पारस्परिक आकर्षण का कारण बनती है।"
+            },
+            "tamil": {
+                "level_easy": "ஈர்ப்பு விசை என்பது பொருட்களை பூமியை நோக்கி இழுக்கும் விசையாகும்.",
+                "level_standard": "ஈர்ப்பு விசை என்பது பொருட்களை ஒன்றோடொன்று ஈர்க்கும் ஒரு இயற்கையான விசையாகும்.",
+                "level_expert": "ஈர்ப்பு விசை என்பது நிறைகளுக்கு இடையே பரஸ்பர ஈர்ப்பை ஏற்படுத்தும் ஒரு அடிப்படை தொடர்பு ஆகும்."
+            },
+            "telugu": {
+                "level_easy": "గురుత్వాకర్షణ అనేది వస్తువులను భూమి వైపుకు లాగే శక్తి.",
+                "level_standard": "గురుత్వాకర్షణ అనేది వస్తువులను ఒకదానికొకటి ఆకర్షించే సహజ శక్తి.",
+                "level_expert": "గురుత్వాకర్షణ అనేది ద్రవ్యరాశుల మధ్య పరస్పర ఆకర్షణకు కారణమయ్యే ఒక ప్రాథమిక పరస్పర చర్య."
+            },
+            "malayalam": {
+                "level_easy": "വസ്തുക്കളെ ഭൂമിയിലേക്ക് വലിക്കുന്ന ശക്തിയാണ് ഗുരുത്വാകർഷണം.",
+                "level_standard": "ഗുരുത്വാകർഷണം വസ്തുക്കളെ പരസ്പരം ആകർഷിക്കുന്ന ഒരു പ്രകൃതിദത്ത ശക്തിയാണ്.",
+                "level_expert": "ഗുരുത്വാകർഷണം പിണ്ഡങ്ങൾക്കിടയിൽ പരസ്പര ആകർഷണത്തിന് കാരണമാകുന്ന ഒരു അടിസ്ഥാന ഇടപെടലാണ്."
+            },
+            "kannada": {
+                "level_easy": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ವಸ್ತುಗಳನ್ನು ಭೂಮಿಯ ಕಡೆಗೆ ಎಳೆಯುವ ಶಕ್ತಿಯಾಗಿದೆ.",
+                "level_standard": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ವಸ್ತುಗಳನ್ನು ಪರಸ್ಪರ ಆಕರ್ಷಿಸುವ ನೈಸರ್ಗಿಕ ಶಕ್ತಿಯಾಗಿದೆ.",
+                "level_expert": "ಗುರುತ್ವಾಕರ್ಷಣೆಯು ದ್ರವ್ಯರಾಶಿಗಳ ನಡುವೆ ಪರಸ್ಪರ ಆಕರ್ಷಣೆಯನ್ನು ಉಂಟುಮಾಡುವ ಮೂಲಭೂತ ಪರಸ್ಪರ ಕ್ರಿಯೆಯಾಗಿದೆ."
+            },
+            "bengali": {
+                "level_easy": "মহাকর্ষ এমন একটি শক্তি যা জিনিসগুলিকে পৃথিবীর দিকে টানে।",
+                "level_standard": "মহাকর্ষ একটি প্রাকৃতিক শক্তি যা বস্তুকে একে অপরের দিকে আকর্ষণ করে।",
+                "level_expert": "মহাকর্ষ একটি মৌলিক মিথস্ক্রিয়া যা ভরের মধ্যে পারস্পরিক আকর্ষণের কারণ হয়।"
+            }
+        }
+    },
+    {
+        "topic": "Cell Division",
+        "translations": {
+            "english": {
+                "level_easy": "Cells divide to make copies of themselves. This helps our bodies grow and fix boo-boos.",
+                "level_standard": "Cell division is the process where a parent cell splits into two or more daughter cells. It is essential for growth, repair, and reproduction in all living things.",
+                "level_expert": "Cell division involves complex regulatory pathways ensuring genomic integrity. It occurs via mitosis for somatic replication or meiosis for gametogenesis, involving distinct stages like prophase, metaphase, and cytokinesis."
+            },
+            "hindi": {
+                "level_easy": "कोशिका विभाजन से कोशिकाएं नई कोशिकाएं बनाती हैं।",
+                "level_standard": "कोशिका विभाजन वह जैविक प्रक्रिया है जिसके द्वारा एक कोशिका दो नई कोशिकाओं में विभाजित होती है।",
+                "level_expert": "कोशिका विभाजन एक विनियमित जैविक तंत्र है जिसमें समसूत्री या अर्धसूत्रीविभाजन शामिल होता है।"
+            },
+            "tamil": {
+                "level_easy": "செல் பிரிவு என்பது செல்கள் புதிய செல்களை உருவாக்கும் முறையாகும்.",
+                "level_standard": "செல் பிரிவு என்பது ஒரு செல் இரண்டு புதிய செல்களாகப் பிரிக்கும் உயிரியல் செயல்முறையாகும்.",
+                "level_expert": "செல் பிரிவு என்பது மைட்டோசிஸ் அல்லது ஒடுக்கற்பிரிவை உள்ளடக்கிய ஒரு ஒழுங்குபடுத்தப்பட்ட உயிரியல் வழிமுறையாகும்."
+            },
+            "telugu": {
+                "level_easy": "కణ విభజన ద్వారా కణాలు కొత్త కణాలను ఏర్పరుస్తాయి.",
+                "level_standard": "కణ విభజన అనేది ఒక కణం రెండు కొత్త కణాలుగా విడిపోయే జీవ ప్రక్రియ.",
+                "level_expert": "కణ విభజన అనేది మైటోసిస్ లేదా మియోసిస్‌ను కలిగి ఉన్న ఒక నియంత్రిత జీవ విధానం."
+            },
+            "malayalam": {
+                "level_easy": "കോശവിഭജനം വഴി കോശങ്ങൾ പുതിയ കോശങ്ങൾ ഉണ്ടാക്കുന്നു.",
+                "level_standard": "ഒരു കോശം രണ്ട് പുതിയ കോശങ്ങളായി വിഭജിക്കപ്പെടുന്ന ജീവശാസ്ത്രപരമായ പ്രക്രിയയാണ് കോശവിഭജനം.",
+                "level_expert": "മൈറ്റോസിസ് അല്ലെങ്കിൽ മയോസിസ് ഉൾപ്പെടുന്ന ഒരു നിയന്ത്രിത ജൈവ സംവിധാനമാണ് കോശ വിഭജനം."
+            },
+            "kannada": {
+                "level_easy": "ಕೋಶ ವಿಭಜನೆಯು ಜೀವಕೋಶಗಳು ಹೊಸ ಕೋಶಗಳನ್ನು ಹೇಗೆ ಮಾಡುತ್ತವೆ ಎಂಬುದಾಗಿದೆ.",
+                "level_standard": "ಕೋಶ ವಿಭಜನೆಯು ಜೀವಕೋಶವು ಎರಡು ಹೊಸ ಕೋಶಗಳಾಗಿ ವಿಭಜಿಸುವ ಜೈವಿಕ ಪ್ರಕ್ರಿಯೆಯಾಗಿದೆ.",
+                "level_expert": "ಕೋಶ ವಿಭಜನೆಯು ಮೈಟೋಸಿಸ್ ಅಥವಾ ಮಿಯೋಸಿಸ್ ಅನ್ನು ಒಳಗೊಂಡಿರುವ ನಿಯಂತ್ರಿತ ಜೈವಿಕ ಕಾರ್ಯವಿಧಾನವಾಗಿದೆ."
+            },
+            "bengali": {
+                "level_easy": "কোষ বিভাজনের মাধ্যমে কোষ নতুন কোষ তৈরি করে।",
+                "level_standard": "কোষ বিভাজন হল একটি জৈবিক প্রক্রিয়া যার মাধ্যমে একটি কোষ দুটি নতুন কোষে বিভক্ত হয়।",
+                "level_expert": "কোষ বিভাজন একটি নিয়ন্ত্রিত জৈবিক প্রক্রিয়া যা মাইটোসিস বা মিয়োসিস জড়িত।"
+            }
+        }
+    },
+    {
+        "topic": "Ecosystem",
+        "translations": {
+            "english": {
+                "level_easy": "An ecosystem is a big home. Plants, animals, and weather all work together there.",
+                "level_standard": "An ecosystem is a community of living organisms interacting with the non-living components of their environment. They form a complex web of energy flow and nutrient cycling.",
+                "level_expert": "An ecosystem is a functional unit consisting of biotic communities and their abiotic environment. It is characterized by trophic structures, biodiversity indices, and the thermodynamics of energy transformation across various levels."
+            },
+            "hindi": {
+                "level_easy": "एक पारिस्थितिकी तंत्र वह जगह है जहाँ पौधे और जानवर एक साथ रहते हैं।",
+                "level_standard": "एक पारिस्थितिकी तंत्र अपने पर्यावरण के साथ बातचीत करने वाले जीवित जीवों का एक समुदाय है।",
+                "level_expert": "एक पारिस्थितिकी तंत्र एक पारिस्थितिक इकाई के रूप में कार्य करने वाले जैविक और अजैविक घटकों का एक गतिशील नेटवर्क है।"
+            },
+            "tamil": {
+                "level_easy": "தாவரங்கள் மற்றும் விலங்குகள் ஒன்றாக வாழும் இடமே சுற்றுச்சூழல் அமைப்பு.",
+                "level_standard": "சுற்றுச்சூழல் அமைப்பு என்பது சுற்றுச்சூழலுடன் தொடர்பு கொள்ளும் உயிரினங்களின் ஒரு சமூகமாகும்.",
+                "level_expert": "சுற்றுச்சூழல் அமைப்பு என்பது ஒரு சூழலியல் அலகாக செயல்படும் உயிரியல் மற்றும் உயிரற்ற கூறுகளின் மாறும் வலையமைப்பாகும்."
+            },
+            "telugu": {
+                "level_easy": "పర్యావరణ వ్యవస్థ అంటే మొక్కలు మరియు జంతువులు కలిసి జీవించే ప్రదేశం.",
+                "level_standard": "పర్యావరణ వ్యవస్థ అనేది వాటి వాతావరణంతో వ్యవహరించే జీవుల సమాజం.",
+                "level_expert": "పర్యావరణ వ్యవస్థ అనేది పర్యావరణ యూనిట్‌గా పనిచేసే బయోటిక్ మరియు అబియోటిక్ భాగాల డైనమిక్ నెట్‌వర్క్."
+            },
+            "malayalam": {
+                "level_easy": "സസ്യങ്ങളും മൃഗങ്ങളും ഒരുമിച്ച് താമസിക്കുന്ന സ്ഥലമാണ് ആവാസവ്യവസ്ഥ.",
+                "level_standard": "ഒരു ആവാസവ്യവസ്ഥ എന്നത് അവരുടെ പരിസ്ഥിതിയുമായി ഇടപഴകുന്ന ജീവജാലങ്ങളുടെ ഒരു സമൂഹമാണ്.",
+                "level_expert": "ഒരു ആവാസവ്യവസ്ഥ എന്നത് പാരിസ്ഥിതിക യൂണിറ്റായി പ്രവർത്തിക്കുന്ന ബയോട്ടിക്, അബയോട്ടിക് ഘടകങ്ങളുടെ ചലനാത്മക ശൃംഖലയാണ്."
+            },
+            "kannada": {
+                "level_easy": "ಪರಿಸರ ವ್ಯವಸ್ಥೆ ಎಂದರೆ ಸಸ್ಯಗಳು ಮತ್ತು ಪ್ರಾಣಿಗಳು ಒಟ್ಟಿಗೆ ವಾಸಿಸುವ ಸ್ಥಳ.",
+                "level_standard": "ಪರಿಸರ ವ್ಯವಸ್ಥೆಯು ತಮ್ಮ ಪರಿಸರದೊಂದಿಗೆ ಸಂವಹನ ನಡೆಸುವ ಜೀವಿಗಳ ಸಮುದಾಯವಾಗಿದೆ.",
+                "level_expert": "ಪರಿಸರ ವ್ಯವಸ್ಥೆಯು ಪರಿಸರ ಘಟಕವಾಗಿ ಕಾರ್ಯನಿರ್ವಹಿಸುವ ಜೈವಿಕ ಮತ್ತು ಅಜೈವಿಕ ಘಟಕಗಳ ಕ್ರಿಯಾತ್ಮಕ ಜಾಲವಾಗಿದೆ."
+            },
+            "bengali": {
+                "level_easy": "বাস্তুতন্ত্র হল এমন একটি জায়গা যেখানে গাছপালা এবং প্রাণী একসাথে বাস করে।",
+                "level_standard": "বাস্তুতন্ত্র হল তাদের পরিবেশের সাথে যোগাযোগকারী জীবন্ত প্রাণীদের একটি সম্প্রদায়।",
+                "level_expert": "বাস্তুতন্ত্র হল জৈব এবং অজৈব উপাদানগুলির একটি গতিশীল নেটওয়ার্ক যা একটি পরিবেশগত একক হিসাবে কাজ করে।"
+            }
+        }
+    },
+    {
+        "topic": "Newton's Laws",
+        "translations": {
+            "english": {
+                "level_easy": "Isaac Newton found three rules for how things move. They explain why we need to push a ball to make it go.",
+                "level_standard": "Newton's three laws of motion describe the relationship between a body and the forces acting upon it. They explain concepts like inertia, acceleration (F=ma), and action-reaction pairs.",
+                "level_expert": "Newton's laws provide the classical foundation for mechanics. The first law defines inertial frames, the second quantifies force as the rate of change of momentum, and the third establishes the symmetry of interaction forces through conservation of momentum."
+            },
+            "hindi": {
+                "level_easy": "चीजें तब आगे बढ़ती हैं जब कोई बल उन्हें धकेलता है या खींचता है।",
+                "level_standard": "न्यूटन के नियम वर्णन करते हैं कि बल गति को कैसे प्रभावित करते हैं।",
+                "level_expert": "न्यूटन के गति के नियम बल, द्रव्यमान और त्वरण के बीच संबंध को परिभाषित करते हैं।"
+            },
+            "tamil": {
+                "level_easy": "பொருட்களை ஒரு விசை தள்ளும்போது அல்லது இழுக்கும்போது அவை நகரும்.",
+                "level_standard": "நியூட்டனின் விதிகள் சக்திகள் எவ்வாறு இயக்கத்தை பாதிக்கின்றன என்பதை விவரிக்கின்றன.",
+                "level_expert": "நியூட்டனின் இயக்க விதிகள் விசை, நிறை மற்றும் முடுக்கம் ஆகியவற்றுக்கு இடையேயான தொடர்பை வரையறுக்கின்றன."
+            },
+            "telugu": {
+                "level_easy": "వస్తువులను ఒక శక్తి నెట్టినప్పుడు లేదా లాగినప్పుడు కదులుతాయి.",
+                "level_standard": "బలాలు కదలికను ఎలా ప్రభావితం చేస్తాయో న్యూటన్ నియమాలు వివరిస్తాయి.",
+                "level_expert": "న్యూటన్ యొక్క చలన నియమాలు బలం, ద్రవ్యరాశి మరియు త్వరణం మధ్య సంబంధాన్ని నిర్వచిస్తాయి."
+            },
+            "malayalam": {
+                "level_easy": "ഒരു ശക്തി അവയെ തള്ളുകയോ വലിക്കുകയോ ചെയ്യുമ്പോൾ വസ്തുക്കൾ നീങ്ങുന്നു.",
+                "level_standard": "സക്തികൾ ചലനത്തെ എങ്ങനെ ബാധിക്കുന്നുവെന്ന് ന്യൂട്ടൻ്റെ നിയമങ്ങൾ വിവരിക്കുന്നു.",
+                "level_expert": "ന്യൂട്ടന്റെ ചലന നിയമങ്ങൾ ശക്തി, പിണ്ഡം, ത്വരണ എന്നിവ തമ്മിലുള്ള ബന്ധം നിർവചിക്കുന്നു."
+            },
+            "kannada": {
+                "level_easy": "ಒಂದು ಬಲವು ವಸ್ತುಗಳನ್ನು ತಳ್ಳಿದಾಗ ಅಥವಾ ಎಳೆದಾಗ ಅವು ಚಲಿಸುತ್ತವೆ.",
+                "level_standard": "ನ್ಯೂಟನ್ರ ನಿಯಮಗಳು ಬಲಗಳು ಚಲನೆಯ ಮೇಲೆ ಹೇಗೆ ಪರಿಣಾಮ ಬೀರುತ್ತವೆ ಎಂಬುದನ್ನು ವಿವರಿಸುತ್ತವೆ.",
+                "level_expert": "ನ್ಯೂಟನ್ರ ಚಲನೆಯ ನಿಯಮಗಳು ಬಲ, ದ್ರವ್ಯರಾಶಿ ಮತ್ತು ವೇಗವರ್ಧನೆಯ ನಡುವಿನ ಸಂಬಂಧವನ್ನು ವ್ಯಾಖ್ಯಾನಿಸುತ್ತವೆ."
+            },
+            "bengali": {
+                "level_easy": "বস্তুগুলি তখন সরে যায় যখন কোন বল তাদের ধাক্কা বা টানে।",
+                "level_standard": "নিউটনের সূত্রগুলি বর্ণনা করে কিভাবে বল গতিকে প্রভাবিত করে।",
+                "level_expert": "নিউটনের গতির সূত্র বল, ভর এবং ত্বরণের মধ্যে সম্পর্ক সংজ্ঞায়িত করে।"
+            }
+        }
+    }
+]

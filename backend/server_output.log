@@ -1,0 +1,8 @@
+ * Serving Flask app 'app'
+ * Debug mode: on
+DEBUG submit_assignment incoming: AID=1, SID=3
+DEBUG submission object created: <Submission (transient 1749497299984)>
+DEBUG submission committed!
+DEBUG all submissions in DB: [<Submission 1>]
+DEBUG checking submission for AID=1, SID=3
+DEBUG submission found: <Submission 1>

@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\deepa\OneDrive\Desktop\Equilearn\backend\verify_upgrades_v2.py", line 3, in <module>
+    from app.services.chatbot_service import chatbot_service
+ImportError: cannot import name 'chatbot_service' from 'app.services.chatbot_service' (C:\Users\deepa\OneDrive\Desktop\Equilearn\backend\app\services\chatbot_service.py)

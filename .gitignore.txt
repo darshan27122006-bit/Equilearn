@@ -1,0 +1,9 @@
+node_modules/
+.vite/
+dist/
+__pycache__/
+*.pyc
+*.log
+uploads/
+.env
+*.db
